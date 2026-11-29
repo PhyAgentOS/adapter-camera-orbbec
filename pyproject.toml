@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "forge-devices-orbbec-camera"
-version = "2.0.1"
+version = "2.0.2"
 description = "Linux Orbbec Gemini 2 depth camera capture and Dora streaming node."
 readme = "README.md"
 requires-python = ">=3.11"
@@ -33,10 +33,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Forgelab-Robotics/adapter-camera-orbbec"
-Repository = "https://github.com/Forgelab-Robotics/adapter-camera-orbbec"
-Documentation = "https://github.com/Forgelab-Robotics/adapter-camera-orbbec#readme"
-Issues = "https://github.com/Forgelab-Robotics/adapter-camera-orbbec/issues"
+Homepage = "https://github.com/PhyAgentOS/adapter-camera-orbbec"
+Repository = "https://github.com/PhyAgentOS/adapter-camera-orbbec"
+Documentation = "https://github.com/PhyAgentOS/adapter-camera-orbbec#readme"
+Issues = "https://github.com/PhyAgentOS/adapter-camera-orbbec/issues"
 
 [dependency-groups]
 dev = [

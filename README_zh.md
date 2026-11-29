@@ -90,7 +90,7 @@ Python 独立示例见 `examples/python_list_devices` 和
 
 ## 配置
 
-完整示例位于 `config/sensor.example.yaml`。主要字段：
+完整示例位于仓库根 `config.example.yaml`（同时保留 `config/sensor.example.yaml` 兼容路径）。主要字段：
 
 - `device_serial`/`device_index`：设备选择，优先使用 serial
 - `color/depth/ir`：流开关、分辨率、帧率、传输格式和控制参数

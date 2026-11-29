@@ -21,7 +21,7 @@ CPU z-buffer；预览画布默认 `640×480`，最多采样 160,000 点、每两
 确保 `dora`、`uv` 和 `image_viewer` 均位于 `PATH`。独立安装 viewer：
 
 ```bash
-git clone https://github.com/Forgelab-Robotics/adapter-viewer-image.git
+git clone https://github.com/PhyAgentOS/adapter-viewer-image.git
 cd adapter-viewer-image
 cargo build --release --locked
 install -Dm755 target/release/image_viewer ~/.local/bin/image_viewer
