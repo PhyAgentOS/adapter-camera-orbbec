@@ -6,6 +6,16 @@ The project follows Semantic Versioning. Dates use the `YYYY-MM-DD` format.
 
 ## Unreleased
 
+## 2.0.2 - 2026-11-30
+
+### Added
+
+- Added repository-root `config.example.yaml` with Chinese parameter comments aligned with `config/sensor.example.yaml` and covered by unit tests.
+
+### Changed
+
+- Updated repository URLs to `PhyAgentOS` and promoted the Forge 2.x (`dora-rs==1.0.1`) Linux executable release line.
+
 ## 2.0.1 - 2026-11-18
 
 ### Fixed

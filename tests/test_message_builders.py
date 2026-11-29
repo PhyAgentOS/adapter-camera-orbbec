@@ -635,8 +635,10 @@ class ConfigTests(unittest.TestCase):
 
     def test_standard_example_loads(self) -> None:
         config = OrbbecConfig.from_yaml_path(PACKAGE_ROOT / "config" / "sensor.example.yaml")
+        root_config = OrbbecConfig.from_yaml_path(PACKAGE_ROOT / "config.example.yaml")
         self.assertGreater(config.color.width, 0)
         self.assertGreater(config.depth.fps, 0)
+        self.assertEqual(root_config, config)
 
     def test_rejects_invalid_device_index_and_stream_size(self) -> None:
         with self.assertRaisesRegex(ValueError, "device_index"):

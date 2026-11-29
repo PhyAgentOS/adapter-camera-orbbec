@@ -16,8 +16,8 @@ Orbbec Gemini RGB, metric depth, infrared and optional organized point-cloud cap
 
 ## Migration status
 
-Node version: **2.0.1**. This Forge 2 patch remains in the prerelease channel while
-sustained-stream and full-system acceptance are pending.
+Node version: **2.0.2**. Formal Forge 2.x release on Dora 1.0.1 with root
+`config.example.yaml` and `PhyAgentOS` repository metadata.
 
 Startup failures now close the capture backend and observer, including failed Dora registration and encoder-thread startup. Encoder failures terminate the node instead of leaving a stalled stream.
 
@@ -43,7 +43,7 @@ uv run --frozen orbbec-camera --config config/sensor.example.yaml
 ```
 
 Use `orbbec-camera --help` (or `uv run --frozen orbbec-camera --help`) for supported CLI options.
-The example configuration is `config/sensor.example.yaml`; choose the actual device and supported
+The example configuration is `config.example.yaml` (mirrored at `config/sensor.example.yaml`); choose the actual device and supported
 stream profiles before starting. This command requires an appropriate Dora dataflow.
 
 ## Capture readiness and failures
