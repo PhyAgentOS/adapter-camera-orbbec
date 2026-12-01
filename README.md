@@ -1,8 +1,33 @@
-[English](README.md) | [中文](README_zh.md)
+# Orbbec camera
 
 [English](README.md) | [简体中文](README_zh.md)
 
-# Orbbec camera
+## Node interfaces and wiring
+
+Acquire RGB-D observations from an Orbbec camera. Enable each stream separately and wire only the streams the consumer uses.
+
+| Entry point | Inputs | Outputs | Typical upstream | Typical downstream |
+| --- | --- | --- | --- | --- |
+| `orbbec-camera` | `tick` | `image/color`, `image/depth`, `image/ir`, `point_cloud` | timer | viewer / policy / estimation |
+
+Declared commands · [pyproject.toml](pyproject.toml) (`orbbec-camera`, `orbbec_camera`, `orbbec-list-devices`, `orbbec-probe-device`)
+
+Port definitions · [config.py](src/forge_devices_orbbec_camera/config.py) · [main.py](src/forge_devices_orbbec_camera/main.py)
+
+Example connections
+
+- [examples/dora_sensor_stream/dataflow_viewer.yaml](examples/dora_sensor_stream/dataflow_viewer.yaml) — `sensor_node/image/color` → `image_viewer/image/color`
+
+### Endpoints and Tool bindings
+
+This node has no Forge ToolEndpoint registration. Its Dora ports are the integration surface.
+
+### Version lines
+
+| Branch | Runtime family | Source for this line |
+| --- | --- | --- |
+| `master` | Forge 2.x | [pyproject.toml](pyproject.toml) · [interface](src/forge_devices_orbbec_camera/main.py) |
+| `stable/1.x` | Forge 1.x | [pyproject.toml](https://github.com/PhyAgentOS/adapter-camera-orbbec/blob/4cfd0cb4aa70045e5437112b9bb7e34f048ed4b8/pyproject.toml) · [interface](https://github.com/PhyAgentOS/adapter-camera-orbbec/blob/4cfd0cb4aa70045e5437112b9bb7e34f048ed4b8/src/forge_devices_orbbec_camera/main.py) |
 
 ## BREAKING CHANGE: Forge 2.x / Dora 1.x migration
 
