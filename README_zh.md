@@ -1,8 +1,33 @@
-[English](README.md) | 中文
+# forge-devices-orbbec-camera
 
 [English](README.md) | [简体中文](README_zh.md)
 
-# forge-devices-orbbec-camera
+## 节点接口与接线
+
+从 Orbbec 相机采集 RGB-D 观测。各路数据流单独启用，按消费节点需要接线。
+
+| 运行入口 | 输入 | 输出 | 常见上游类型 | 常见下游类型 |
+| --- | --- | --- | --- | --- |
+| `orbbec-camera` | `tick` | `image/color`, `image/depth`, `image/ir`, `point_cloud` | 定时器 | 显示节点 / 策略 / 状态估计 |
+
+命令定义 · [pyproject.toml](pyproject.toml) (`orbbec-camera`, `orbbec_camera`, `orbbec-list-devices`, `orbbec-probe-device`)
+
+端口定义 · [config.py](src/forge_devices_orbbec_camera/config.py) · [main.py](src/forge_devices_orbbec_camera/main.py)
+
+示例接线
+
+- [examples/dora_sensor_stream/dataflow_viewer.yaml](examples/dora_sensor_stream/dataflow_viewer.yaml) — `sensor_node/image/color` → `image_viewer/image/color`
+
+### Endpoint 注册与 Tool 映射
+
+本仓节点通过 Dora 端口接入，未注册 Forge ToolEndpoint。
+
+### 版本适用范围
+
+| 分支 | 运行环境 | 对应版本源码 |
+| --- | --- | --- |
+| `master` | Forge 2.x | [pyproject.toml](pyproject.toml) · [接口实现](src/forge_devices_orbbec_camera/main.py) |
+| `stable/1.x` | Forge 1.x | [pyproject.toml](https://github.com/PhyAgentOS/adapter-camera-orbbec/blob/4cfd0cb4aa70045e5437112b9bb7e34f048ed4b8/pyproject.toml) · [接口实现](https://github.com/PhyAgentOS/adapter-camera-orbbec/blob/4cfd0cb4aa70045e5437112b9bb7e34f048ed4b8/src/forge_devices_orbbec_camera/main.py) |
 
 ## BREAKING CHANGE：Forge 2.x / Dora 1.x 迁移
 
